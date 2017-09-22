@@ -65,3 +65,7 @@ set QT_API=pyqt
 import sys
 if "C:\\My_Python_Lib" not in sys.path:
     sys.path.append("C:\\My_Python_Lib")
+
+
+# Run a script
+"T:\PortableApps\Python\Portable Python 3.2.5.1\App\Python" -i "G:\SW Dev\Python\Projects\Hanoi\hanoi_gui.py"
