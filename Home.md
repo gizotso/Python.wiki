@@ -1,6 +1,6 @@
 # Getting Started
 
-
+```
 <WinPython>
 ├── notebooks
 ├── scripts
@@ -12,7 +12,7 @@
 └── tools
 └── python-3.4.3
     └── notebook_cookie_secret
-	
+```	
 
 PYTHONHOME
 
@@ -29,13 +29,14 @@ b) %APPDATA% (environment varaible)
 c) %APPDATA%\Pyscripter
 
 Using PySCripter with Unregistered Python
-
+```
 SET PYTHONHOME=E:\PortablePython
 PyScripter --PYTHON25 --PYTHONPATHDLL "E:\PortablePython" %1 %2 %3 %4 %5
-The %PYTHONHOME% environment variable is not used by PyScripter directly but by
-Python to find the installed libraries.
+```
+The %PYTHONHOME% environment variable is not used by PyScripter directly but by Python to find the installed libraries.
 
 :: <WinPython>\scripts
+```
 @echo off
 env.bat
 set WINPYDIR=%~dp0..\python-3.4.3
@@ -43,12 +44,14 @@ set WINPYVER=3.4.3.5
 set HOME=%WINPYDIR%\..\settings
 set WINPYARCH="WIN32"
 if  "%WINPYDIR:~-5%"=="amd64" set WINPYARCH="WIN-AMD64"
+```
 
 --> WINPYDIR=T:\PortableApps\Python\WinPython-32bit-3.4.3.5\scripts\..\python-3.4.3
 -->          T:\PortableApps\Python\WinPython-32bit-3.4.3.5\python-3.4.3
 
 
 https://github.com/winpython/winpython/issues/351
+```
 @echo off
 set WINPYDIR=C:\Program Files\WinPython-3.4.4.2\python-3.4.4.amd64
 set WINPYVER=3.4.4.2
@@ -59,7 +62,7 @@ spyder.exe %*
 
 rem force default Qt kit for Spyder
 set QT_API=pyqt
-
+```
 
 
 import sys
@@ -68,4 +71,6 @@ if "C:\\My_Python_Lib" not in sys.path:
 
 
 # Run a script
+```
 "T:\PortableApps\Python\Portable Python 3.2.5.1\App\Python" -i "G:\SW Dev\Python\Projects\Hanoi\hanoi_gui.py"
+```
